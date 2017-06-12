@@ -11,3 +11,4 @@ However, if the test expression evaluates to 0 (false), the number is odd.
 Here is the output 
 
 [[https://github.com/ankiw/Python_Programming/blob/master/LAB1/output1.PNG]]
+[[https://github.com/ankiw/Python_Programming/blob/master/LAB1/output2.PNG]]
