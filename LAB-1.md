@@ -27,3 +27,5 @@ P=2x+2y
 P=2(x+y)
 
 Here is the output :
+
+[[https://github.com/ankiw/Python_Programming/blob/master/LAB1/rectangle_output.PNG]]
