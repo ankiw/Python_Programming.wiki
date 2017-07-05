@@ -1,7 +1,7 @@
 **Case1:Dictionaries**
 **a.What we should do for having a dictionary that has order (dictionaries do not have order)**
 
-Answer
+Answer:  
 The order is not arbitrary, but depends on the insertion and deletion history of the dictionary or set, as well as on the specific Python implementation. For 'dictionary', you can also read 'set'; sets are implemented as dictionaries with just keys and no values.
 
 Python use hash table for storing the dictionaries, so there is no order in dictionaries or other iterable objects that use hash table.The only thing about dictionary ordering you can rely on is that the order will remain the same if there are no modifications to the dictionary; e.g., iterating over a dictionary twice without modifying it will result in the same sequence of keys. However, though the order of Python dictionaries is deterministic, it can be influenced by factors such as the order of insertions and removals, so equal dictionaries can end up with different orderings:
