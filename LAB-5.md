@@ -9,7 +9,7 @@ TASK 2---2.In tutorial 3, we have created tic tac toe. Encapsulate the functions
 
 [[https://github.com/ankiw/Python_Programming/blob/master/LAB/LAB%205/output1.PNG]]
 
-[[https://github.com/ankiw/Python_Programming/blob/master/LAB/LAB%205/output1.1PNG]]
+[[https://github.com/ankiw/Python_Programming/blob/master/LAB/LAB%205/output1.1.PNG]]
 
 TASK 3---Using Numpyimplement game of life for random matrix of size 10*10. Your python source code should show calculations for birth , survive and death as given in rules below.Hint: refer this linkto know rules of game of lifehttp://jakevdp.github.io/blog/2013/08/07/conways-game-of-life/
 
